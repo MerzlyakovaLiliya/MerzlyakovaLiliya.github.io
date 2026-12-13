@@ -12,5 +12,15 @@
 - `meow1.html` — о исполнителе
 - `meow2.html` — главные хиты
 - `meow3.html` — почему популярен
+- `images/` — обложки треков и аватар
 
-© 2026 Unofficial Fan Site. Все права принадлежат nyan.mp3 и KOALA MUSIC / Union Music.
+## 🖼️ Картинки
+В папке `images/` должны лежать:
+- `avatar.jpg` — аватарка (400×400)
+- `cover-castle.jpg` — digital.castle
+- `cover-batarey.jpg` — У батарей
+- `cover-wklc.jpg` — Почему котикам компьютеры не нравятся
+- `cover-pop.jpg` — nyan.pop
+- `cover-mech.jpg` — если я буду в средневековье...
+
+© 2026 Unofficial Fan Site. Все права принадлежат nyan.mp3 и KOALA MUSIC.
