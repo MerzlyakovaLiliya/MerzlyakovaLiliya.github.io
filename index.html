@@ -1,117 +1,185 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="nyan.mp3 — виртуальный котёнок в цифровом замке. Официальная фан-страница исполнителя." />
-  <title>nyan.mp3 — digital.castle</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>nyan.mp3 — Virtual Kitten Hyperpop</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="noise"></div>
-  <header class="topbar">
-    <a class="brand" href="#top"><span class="brand-mark">✦</span> nyan.mp3</a>
-    <nav>
-      <a href="#about">об артисте</a>
-      <a href="#releases">релизы</a>
-      <a href="#links">ссылки</a>
+    <div class="pixel-grid"></div>
+    <div class="stars-bg"></div>
+    <div class="warm-glow glow-1"></div>
+    <div class="warm-glow glow-2"></div>
+    <div class="warm-glow glow-3"></div>
+    <div class="snowflakes" id="snowflakes"></div>
+
+    <nav class="main-nav">
+        <a href="index.html" class="nav-logo">🐱 nyan.mp3</a>
+        <div class="nav-links">
+            <a href="index.html" class="nav-link active">Главная</a>
+            <a href="meow1.html" class="nav-link">О исполнителе</a>
+            <a href="meow2.html" class="nav-link">Главные хиты</a>
+            <a href="meow3.html" class="nav-link">Почему популярен</a>
+        </div>
+        <button class="nav-toggle" id="navToggle">☰</button>
     </nav>
-    <a class="top-cta" href="#releases">слушать <span>↗</span></a>
-  </header>
 
-  <main id="top">
-    <section class="hero">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="dot"></span> виртуальный котёнок / 2026</p>
-        <h1>МЯУ.<br><em>ЗАГРУЗКА</em><br>ЗАВЕРШЕНА.</h1>
-        <p class="hero-text">Музыка из цифрового замка, где гиперпоп встречается с русской поп-сценой, а каждый трек — новый уровень.</p>
-        <div class="hero-actions">
-          <a class="button primary" href="https://www.youtube.com/@nyan.mp3" target="_blank" rel="noreferrer">смотреть на YouTube <span>↗</span></a>
-          <a class="button ghost" href="#about">исследовать мир</a>
+    <header class="hero">
+        <div class="pixel-badge">★ VIRTUAL KITTEN ★</div>
+        <div class="avatar-frame">
+            <img src="https://i.scdn.co/image/ab67616d0000b273d26c3c192d72e3b5b8659081"
+                 alt="nyan.mp3 avatar"
+                 class="hero-avatar-img"
+                 onerror="this.src='https://placehold.co/400x400/ffb347/1a1033?text=NYAN.MP3&font=kalam'">
         </div>
-      </div>
-      <div class="hero-art" aria-label="Абстрактная обложка digital.castle">
-        <div class="orbit orbit-a"></div>
-        <div class="orbit orbit-b"></div>
-        <div class="castle">
-          <div class="castle-roof"></div>
-          <div class="castle-body">
-            <span class="window w1"></span><span class="window w2"></span><span class="window w3"></span>
-            <span class="door"></span>
-          </div>
-          <div class="tower tower-left"><span></span></div>
-          <div class="tower tower-right"><span></span></div>
+        <h1 class="glitch" data-text="nyan.mp3">nyan.mp3</h1>
+        <p class="tagline">виртуальный исполнитель · продюсер · дизайнер</p>
+        <div class="pixel-divider"></div>
+        <p class="since">в сети с 2022 · 331,6K monthly listeners</p>
+        <div class="pixel-dots">
+            <span></span><span></span><span></span><span></span><span></span>
         </div>
-        <div class="cat-face"><span class="ear left"></span><span class="ear right"></span><span class="eye e1"></span><span class="eye e2"></span><span class="mouth">ω</span></div>
-        <div class="art-label">DIGITAL<br>CASTLE</div>
-        <div class="art-meta">NYAN.MP3<br>KOALA MUSIC</div>
-      </div>
-    </section>
+    </header>
 
-    <section class="ticker" aria-label="Лента">
-      <div>nyan.mp3&nbsp; ✦ &nbsp;digital.castle&nbsp; ✦ &nbsp;hyperpop&nbsp; ✦ &nbsp;мяу&nbsp; ✦ &nbsp;nyan.mp3&nbsp; ✦ &nbsp;digital.castle&nbsp; ✦ &nbsp;hyperpop&nbsp; ✦ &nbsp;мяу&nbsp; ✦ &nbsp;</div>
-    </section>
+    <main>
+        <section class="intro-section">
+            <h2 class="section-title">// добро пожаловать</h2>
+            <p class="intro-text">
+                Неофициальный фан-сайт, посвящённый <strong>nyan.mp3</strong> — виртуальному исполнителю
+                и автору вирусных хитов <em>«У батарей»</em>, <em>«Почему котикам компьютеры не нравятся»</em>
+                и альбома <em>«digital.castle»</em>, вышедшего 3 декабря 2026 года.
+            </p>
+            <div class="quick-links">
+                <a href="meow1.html" class="quick-card">
+                    <div class="quick-icon">📖</div>
+                    <h3>О исполнителе</h3>
+                    <p>Биография и путь к славе</p>
+                </a>
+                <a href="meow2.html" class="quick-card">
+                    <div class="quick-icon">🎵</div>
+                    <h3>Главные хиты</h3>
+                    <p>Треки, покорившие чарты</p>
+                </a>
+                <a href="meow3.html" class="quick-card">
+                    <div class="quick-icon">💜</div>
+                    <h3>Почему популярен</h3>
+                    <p>Секрет успеха у молодёжи</p>
+                </a>
+            </div>
+        </section>
 
-    <section class="section about" id="about">
-      <div class="section-kicker">01 / персонаж</div>
-      <div class="about-grid">
-        <div>
-          <h2>Кто такой<br><span>nyan.mp3?</span></h2>
-        </div>
-        <div class="about-copy">
-          <p class="lead">Виртуальный котёнок, который превращает тревожные мысли, тёплые комнаты и интернет-эстетику в музыку.</p>
-          <p>Здесь нет строгих границ между попом, рэпом и hyperpop: есть только настроение, ночной экран и желание нажать «повторить».</p>
-          <div class="stats">
-            <div><strong>01</strong><span>цифровой<br>котёнок</span></div>
-            <div><strong>∞</strong><span>уровней<br>в замке</span></div>
-            <div><strong>24/7</strong><span>режим<br>мяу</span></div>
-          </div>
-        </div>
-      </div>
-    </section>
+        <section class="gallery-section">
+            <h2 class="section-title">// обложки релизов</h2>
+            <p class="gallery-intro">Кликни — откроется в полном размере 🖼️</p>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-full="https://i.scdn.co/image/ab67616d0000b273d26c3c192d72e3b5b8659081">
+                    <img src="https://placehold.co/500x500/ffb347/1a1033?text=NYAN.MP3&font=kalam"
+                         alt="Основной образ"
+                         class="gallery-img">
+                    <div class="gallery-overlay">
+                        <h4>nyan.mp3</h4>
+                        <p>virtual kitten 🐱</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-full="https://i.scdn.co/image/ab67616d0000b2735f4c8c0d2d1f4e5a8f1d7e9c">
+                    <img src="https://placehold.co/500x500/f8877a/1a1033?text=У+БАТАРЕЙ&font=kalam"
+                         alt="У батарей"
+                         class="gallery-img">
+                    <div class="gallery-overlay">
+                        <h4>У батарей</h4>
+                        <p>2024 · 11M+ прослушиваний 🔥</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-full="https://i.scdn.co/image/ab67616d0000b2738a2c4d5e6f7a8b9c0d1e2f3a">
+                    <img src="https://placehold.co/500x500/c8b6ff/1a1033?text=КОМ+НЕ+НРАВ.+&font=kalam"
+                         alt="Почему котикам компьютеры не нравятся"
+                         class="gallery-img">
+                    <div class="gallery-overlay">
+                        <h4>Почему котикам...</h4>
+                        <p>2023 · glitch-hop 🖱️</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-full="https://i.scdn.co/image/ab67616d0000b273b3c4d5e6f7a8b9c0d1e2f3a4">
+                    <img src="https://placehold.co/500x500/ffc2d1/1a1033?text=digital.castle&font=kalam"
+                         alt="digital.castle"
+                         class="gallery-img">
+                    <div class="gallery-overlay">
+                        <h4>digital.castle</h4>
+                        <p>альбом · 2026 🏰</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-full="https://i.scdn.co/image/ab67616d0000b273c4d5e6f7a8b9c0d1e2f3a4b5">
+                    <img src="https://placehold.co/500x500/b8e6d8/1a1033?text=МЕЧ&font=kalam"
+                         alt="Огромный меч"
+                         class="gallery-img">
+                    <div class="gallery-overlay">
+                        <h4>Огромный меч</h4>
+                        <p>2026 · medieval ⚔️</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-full="https://i.scdn.co/image/ab67616d0000b273d5e6f7a8b9c0d1e2f3a4b5c6">
+                    <img src="https://placehold.co/500x500/ff9eb5/1a1033?text=ВЕСНА&font=kalam"
+                         alt="Этою весной"
+                         class="gallery-img">
+                    <div class="gallery-overlay">
+                        <h4>Этою весной</h4>
+                        <p>2026 · 2.1M прослуш. 🌸</p>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-    <section class="section releases" id="releases">
-      <div class="section-kicker">02 / latest drop</div>
-      <div class="release-heading">
-        <h2>digital.<br><span>castle</span></h2>
-        <p>альбом<br>2026</p>
-      </div>
-      <div class="tracklist">
-        <button class="track active" data-track="0"><span class="track-no">01</span><span class="track-name">бездомный король</span><span class="track-time">01:47</span><span class="play-icon">▶</span></button>
-        <button class="track" data-track="1"><span class="track-no">02</span><span class="track-name">друзья и подруги</span><span class="track-time">02:09</span><span class="play-icon">▶</span></button>
-        <button class="track" data-track="2"><span class="track-no">03</span><span class="track-name">одинокие слуги</span><span class="track-time">01:36</span><span class="play-icon">▶</span></button>
-        <button class="track" data-track="3"><span class="track-no">04</span><span class="track-name">если я буду в средневековье...</span><span class="track-time">01:45</span><span class="play-icon">▶</span></button>
-        <button class="track" data-track="4"><span class="track-no">05</span><span class="track-name">письмо</span><span class="track-time">01:52</span><span class="play-icon">▶</span></button>
-        <button class="track" data-track="5"><span class="track-no">06</span><span class="track-name">дом</span><span class="track-time">01:59</span><span class="play-icon">▶</span></button>
-        <button class="track" data-track="6"><span class="track-no">07</span><span class="track-name">проклятый кузнец</span><span class="track-time">01:40</span><span class="play-icon">▶</span></button>
-      </div>
-      <div class="player">
-        <div class="player-now"><span class="equalizer"><i></i><i></i><i></i></span><span id="nowPlaying">бездомный король</span></div>
-        <div class="player-controls"><button id="prev">◀◀</button><button class="big-play" id="play">▶</button><button id="next">▶▶</button></div>
-        <div class="player-status"><span id="playerStatus">демо-интерфейс</span><span>00:00 / --:--</span></div>
-      </div>
-      <p class="note">Кнопки треков открывают визуальный интерфейс. Для прослушивания используй официальные площадки ниже.</p>
-    </section>
+        <section class="stats-section">
+            <h2 class="section-title">// цифры говорят</h2>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number" data-target="331.6">0</div>
+                    <div class="stat-unit">K</div>
+                    <div class="stat-label">monthly listeners Spotify</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-target="11.1">0</div>
+                    <div class="stat-unit">M</div>
+                    <div class="stat-label">прослушиваний «У батарей»</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-target="848">0</div>
+                    <div class="stat-unit">K</div>
+                    <div class="stat-label">подписчиков в TikTok</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-target="9.5">0</div>
+                    <div class="stat-unit">M</div>
+                    <div class="stat-label">лайков в TikTok</div>
+                </div>
+            </div>
+        </section>
 
-    <section class="section links" id="links">
-      <div class="section-kicker">03 / enter the castle</div>
-      <div class="links-grid">
-        <div><h2>Открыть<br><span>порталы</span></h2><p>Подпишись, чтобы не пропустить следующий апдейт из цифрового замка.</p></div>
-        <div class="portal-list">
-          <a href="https://www.youtube.com/@nyan.mp3" target="_blank" rel="noreferrer"><span>YouTube</span><small>official artist channel</small><b>↗</b></a>
-          <a href="https://t.me/nyanmp3" target="_blank" rel="noreferrer"><span>Telegram</span><small>новости / мемы / мяу</small><b>↗</b></a>
-          <a href="https://taplink.cc/nyanmp3" target="_blank" rel="noreferrer"><span>Все площадки</span><small>taplink / streaming</small><b>↗</b></a>
-        </div>
-      </div>
-    </section>
-  </main>
+        <section class="links">
+            <h2 class="section-title">// слушать и следить</h2>
+            <div class="link-grid">
+                <a href="https://open.spotify.com/artist/7sEw8K65V52MWFCVVunhqb" target="_blank" class="btn spotify">Spotify</a>
+                <a href="https://www.tiktok.com/@nyan_mp3" target="_blank" class="btn tiktok">TikTok</a>
+                <a href="https://t.me/nyanmp3" target="_blank" class="btn telegram">Telegram</a>
+                <a href="https://vk.com/nyanmp3" target="_blank" class="btn vk">VKontakte</a>
+                <a href="https://music.yandex.ru/artist/17498013" target="_blank" class="btn yandex">Яндекс</a>
+                <a href="https://soundcloud.com/nyanmp3" target="_blank" class="btn soundcloud">SoundCloud</a>
+            </div>
+        </section>
+    </main>
 
-  <footer>
-    <span>© 2026 nyan.mp3 universe</span><span>made with pixels &amp; мяу</span>
-  </footer>
-  <script src="script.js"></script>
+    <div class="lightbox" id="lightbox">
+        <span class="lightbox-close" id="lightboxClose">✕</span>
+        <img src="" alt="Полноразмерное изображение" id="lightboxImg">
+        <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+
+    <footer>
+        <p>© 2026 Unofficial Fan Site · <span class="glow-text">digital.castle</span></p>
+        <p class="small">All rights belong to nyan.mp3 & KOALA MUSIC</p>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
