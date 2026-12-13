@@ -23,4 +23,10 @@
 - `cover-pop.jpg` — nyan.pop
 - `cover-mech.jpg` — если я буду в средневековье...
 
+## 🎵 Слушать
+- [Spotify](https://open.spotify.com/artist/7sEw8K65V52MWFCVVunhqb)
+- [VK Музыка](https://vk.com/nyanmp3)
+- [Zvuk](https://zvuk.com/search?query=nyan.mp3)
+- [Яндекс Музыка](https://music.yandex.ru/artist/17498013)
+
 © 2026 Unofficial Fan Site. Все права принадлежат nyan.mp3 и KOALA MUSIC.
