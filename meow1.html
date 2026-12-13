@@ -1,22 +1,139 @@
-<!doctype html>
-<html>
-    <head>
-        <meta charset="utf-8">
-        <title>nyan.mp</title>
-        <link rel="stylesheet" href="style.css">
-    </head>
-    <body>
-        <h1>Исполнитель
-        </h1>
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>О исполнителе — nyan.mp3</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="pixel-grid"></div>
+    <div class="stars-bg"></div>
+    <div class="warm-glow glow-1"></div>
+    <div class="warm-glow glow-2"></div>
+    <div class="snowflakes" id="snowflakes"></div>
 
-        <ul>
-            <li><a href="index.html">главная</a></li>
-            <li><a href="meow2.html">главные хиты</a></li>
-            <li><a href="meow3.html">за что так полюбился молодежи</a></li>
-        </ul>
+    <nav class="main-nav">
+        <a href="index.html" class="nav-logo">🐱 nyan.mp3</a>
+        <div class="nav-links">
+            <a href="index.html" class="nav-link">Главная</a>
+            <a href="meow1.html" class="nav-link active">О исполнителе</a>
+            <a href="meow2.html" class="nav-link">Главные хиты</a>
+            <a href="meow3.html" class="nav-link">Почему популярен</a>
+        </div>
+        <button class="nav-toggle" id="navToggle">☰</button>
+    </nav>
 
-        <h2>Виртуальный котенок333</h2>
+    <header class="page-header">
+        <h1 class="glitch" data-text="О ИСПОЛНИТЕЛЕ">О ИСПОЛНИТЕЛЕ</h1>
+        <div class="pixel-divider"></div>
+        <p class="page-subtitle">история виртуального котёнка</p>
+    </header>
 
-        <p>Nyan.mp3 — это виртуальный музыкальный проект (часто его называют «виртуальный котёнок»). За этим псевдонимом скрывается реальный человек — Сергей Сергеевич Налетов. Он выступает как виртуальный исполнитель, продюсер и дизайнер. Музыкальную карьеру начал в октябре 2022 года.</p>
-    </body>
+    <main class="page-content">
+        <section class="bio-section">
+            <div class="bio-card">
+                <div class="bio-photo">
+                    <img src="images/cover-castle.jpg" alt="nyan.mp3" onerror="this.parentElement.innerHTML='<div style=\'width:100%;height:300px;background:var(--glass);display:flex;align-items:center;justify-content:center;font-size:6rem\'>🐱</div>'">
+                    <div class="photo-caption">🐱 nyan.mp3 — виртуальный котёнок</div>
+                </div>
+                <h2 class="section-title">// кто такой nyan.mp3?</h2>
+                <p>
+                    <strong>nyan.mp3</strong> — виртуальный исполнитель, продюсер и дизайнер, 
+                    начавший карьеру в <span class="highlight">октябре 2022 года</span>. 
+                    За маской милого котёнка скрывается талантливый музыкант, который сам 
+                    пишет тексты, создаёт биты и рисует обложки.
+                </p>
+                <p>
+                    Его музыка — это микс из <em>hyperpop</em>, <em>glitch-hop</em>, <em>breakcore</em> 
+                    и искренней лирики. За 4 года артист собрал <span class="highlight">331,6K</span> 
+                    ежемесячных слушателей на Spotify и миллионы просмотров клипов в TikTok.
+                </p>
+            </div>
+        </section>
+
+        <section class="timeline-section">
+            <h2 class="section-title">// путь к славе</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">ОКТ 2022</div>
+                        <h3>Первые треки</h3>
+                        <p>Начало музыкальной карьеры. Никто не знает, что виртуальный котёнок 
+                        скоро станет голосом целого поколения.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">ИЮЛ 2023</div>
+                        <h3>Почему котикам компьютеры не нравятся</h3>
+                        <p>Вирусный хит. Трек взрывает TikTok и приносит артисту 
+                        первую волну популярности. Лейбл: Union Music.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">ДЕК 2024</div>
+                        <h3>У батарей</h3>
+                        <p>20 декабря выходит <span class="highlight">«У батарей»</span> — трек о ностальгии, 
+                        который набирает <strong>11+ млн прослушиваний</strong> и попадает в топ-чарты. Лейбл: KOALA MUSIC.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2025</div>
+                        <h3>Альбом nyan.pop</h3>
+                        <p>Выход полноформатного альбома <strong>nyan.pop</strong> — первая масштабная 
+                        работа, закрепившая статус артиста.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">ДЕК 2026</div>
+                        <h3>digital.castle</h3>
+                        <p>3 декабря выходит новый альбом <span class="highlight">digital.castle</span> — 7 треков 
+                        о замках, дружбе, одиночестве и взрослении. Самый зрелый релиз на сегодня.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="facts-section">
+            <h2 class="section-title">// интересные факты</h2>
+            <div class="facts-grid">
+                <div class="fact-card">
+                    <div class="fact-icon">🎨</div>
+                    <h3>DIY-артист</h3>
+                    <p>Сам пишет тексты, продюсирует, мастерит треки и рисует обложки.</p>
+                </div>
+                <div class="fact-card">
+                    <div class="fact-icon">🐱</div>
+                    <h3>Виртуальный котик</h3>
+                    <p>Личность артиста скрыта — образ добавляет загадочности.</p>
+                </div>
+                <div class="fact-card">
+                    <div class="fact-icon">💿</div>
+                    <h3>Лейблы</h3>
+                    <p>Union Music → KOALA MUSIC — карьерный рост через крупные лейблы.</p>
+                </div>
+                <div class="fact-card">
+                    <div class="fact-icon">📧</div>
+                    <h3>Контакты</h3>
+                    <p>nyanyanmp3@gmail.com<br>Telegram: @nyanmp3</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Unofficial Fan Site · <span class="glow-text">digital.castle</span></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
 </html>
